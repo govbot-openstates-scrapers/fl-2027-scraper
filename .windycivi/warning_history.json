@@ -10,5 +10,17 @@
     ],
     "failure_type": "NONE",
     "error_summary": ""
+  },
+  "2026-12-11": {
+    "warning_count": 239,
+    "error_count": 1,
+    "skipped_count": 0,
+    "sample_warnings": [
+      "19:16:48 WARNING fl.bills.BillDetail: No analysis table for HB 11",
+      "19:16:48 WARNING fl.bills.BillDetail: No citations table for HB 11",
+      "19:16:48 WARNING fl.bills.BillDetail: No chapter law table for HB 11"
+    ],
+    "failure_type": "NONE",
+    "error_summary": ""
   }
 }
